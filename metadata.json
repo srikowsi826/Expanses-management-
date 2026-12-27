@@ -1,0 +1,6 @@
+{
+  "name": "SiteLedger",
+  "description": "Offline-first construction business ERP for managing projects, fleet vehicles, employee salaries, attendance, bills, and financial reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
